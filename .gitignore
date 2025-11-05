@@ -1,10 +1,10 @@
 #ignoring the large data files
-data/
+/data/
 
 #ignoring the temporary cache files
 pycache/
 
-
+!src/data/
 # Ignore environment files
 .env
 *.env
