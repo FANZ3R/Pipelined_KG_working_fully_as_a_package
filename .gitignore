@@ -1,0 +1,12 @@
+#ignoring the large data files
+data/
+
+#ignoring the temporary cache files
+pycache/
+
+
+# Ignore environment files
+.env
+*.env
+venv/
+.env/
